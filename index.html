@@ -1,56 +1,95 @@
+
 <!DOCTYPE html>
 <html lang="uz">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    >
 
     <meta name="theme-color" content="#080b10">
+
+    <meta
+        name="description"
+        content="Uzbekistan Car Simulator 3D - Chevrolet Cobalt"
+    >
+
     <title>Uzbekistan Car Simulator 3D</title>
 
-    <link rel="stylesheet" href="style.css?v=10">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css?v=11">
 </head>
 
 <body>
 
     <!-- YUKLANISH EKRANI -->
     <div id="loading">
+
         <div class="loader"></div>
 
         <h2>UZBEKISTAN CAR SIMULATOR</h2>
-        <p id="loading-text">3D dvigatel ishga tushmoqda...</p>
+
+        <p id="loading-text">
+            3D dvigatel ishga tushmoqda...
+        </p>
 
         <div class="progress">
             <div id="progress-bar"></div>
         </div>
 
         <span id="progress-value">0%</span>
+
     </div>
 
-    <!-- O'YIN -->
+
+    <!-- ASOSIY O'YIN -->
     <main id="game">
 
+        <!-- YUQORIDAGI MA'LUMOT -->
         <div id="top-info">
+
             <span>UZBEKISTAN CAR SIMULATOR</span>
+
             <span>COBALT EDITION</span>
+
         </div>
 
+
+        <!-- 3D SAHNA -->
         <div id="scene"></div>
 
-        <!-- KAMERA TUGMALARI -->
+
+        <!-- KAMERA BOSHQARUVI -->
         <div id="camera-panel" hidden>
-            <button id="outside-button" class="camera-button active">
+
+            <button
+                id="outside-button"
+                class="camera-button active"
+                type="button"
+            >
                 🚘 Tashqi
             </button>
 
-            <button id="interior-button" class="camera-button">
+            <button
+                id="interior-button"
+                class="camera-button"
+                type="button"
+            >
                 🎮 Salon
             </button>
+
         </div>
 
     </main>
 
-    <script type="module" src="script.js?v=10"></script>
+
+    <!-- JAVASCRIPT -->
+    <script
+        type="module"
+        src="./script.js?v=11"
+    ></script>
 
 </body>
 </html>
